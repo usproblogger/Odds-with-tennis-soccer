@@ -1,46 +1,13 @@
 [
   {
-    "sport": "tennis",
-    "gameDate": "2026-12-02T20:13:12.664049+00:00",
-    "awayTeam": "Alexander Shevchenko",
-    "homeTeam": "Adrian Mannarino",
-    "awayOdds": "+102",
-    "homeOdds": "-122",
-    "favTeam": "Adrian Mannarino",
-    "leadML": -122,
-    "gap": 14
-  },
-  {
-    "sport": "tennis",
-    "gameDate": "2026-12-02T20:14:12.664049+00:00",
-    "awayTeam": "Alex Michelsen",
-    "homeTeam": "Juan Manuel Cerundolo",
-    "awayOdds": "-338",
-    "homeOdds": "+268",
-    "favTeam": "Alex Michelsen",
-    "leadML": -338,
-    "gap": 15
-  },
-  {
-    "sport": "tennis",
-    "gameDate": "2026-12-02T21:48:12.664049+00:00",
-    "awayTeam": "Quentin Halys",
-    "homeTeam": "Lorenzo Sonego",
-    "awayOdds": "-132",
-    "homeOdds": "+112",
-    "favTeam": "Quentin Halys",
-    "leadML": -132,
-    "gap": 14
-  },
-  {
     "sport": "basketball",
     "gameDate": "2026-12-03T00:10:00Z",
     "awayTeam": "Denver Nuggets",
     "homeTeam": "Philadelphia 76ers",
-    "awayOdds": "-233",
-    "homeOdds": "+194",
+    "awayOdds": "-323",
+    "homeOdds": "+260",
     "favTeam": "Denver Nuggets",
-    "leadML": -233,
+    "leadML": -323,
     "gap": 14
   },
   {
@@ -48,10 +15,10 @@
     "gameDate": "2026-12-03T00:10:00Z",
     "awayTeam": "Memphis Grizzlies",
     "homeTeam": "Detroit Pistons",
-    "awayOdds": "+225",
-    "homeOdds": "-278",
+    "awayOdds": "+146",
+    "homeOdds": "-175",
     "favTeam": "Detroit Pistons",
-    "leadML": -278,
+    "leadML": -175,
     "gap": 14
   },
   {
@@ -59,7 +26,7 @@
     "gameDate": "2026-12-03T00:40:00Z",
     "awayTeam": "Charlotte Hornets",
     "homeTeam": "Boston Celtics",
-    "awayOdds": "+440",
+    "awayOdds": "+430",
     "homeOdds": "-588",
     "favTeam": "Boston Celtics",
     "leadML": -588,
@@ -70,10 +37,10 @@
     "gameDate": "2026-12-03T00:40:00Z",
     "awayTeam": "Tampa Bay Lightning",
     "homeTeam": "Montr\u00e9al Canadiens",
-    "awayOdds": "+114",
-    "homeOdds": "-135",
+    "awayOdds": "+120",
+    "homeOdds": "-143",
     "favTeam": "Montr\u00e9al Canadiens",
-    "leadML": -135,
+    "leadML": -143,
     "gap": 14
   },
   {
@@ -111,7 +78,40 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-03T04:18:12.664049+00:00",
+    "gameDate": "2026-12-03T07:50:17.639356+00:00",
+    "awayTeam": "Alexander Shevchenko",
+    "homeTeam": "Adrian Mannarino",
+    "awayOdds": "+102",
+    "homeOdds": "-122",
+    "favTeam": "Adrian Mannarino",
+    "leadML": -122,
+    "gap": 14
+  },
+  {
+    "sport": "tennis",
+    "gameDate": "2026-12-03T07:51:17.639356+00:00",
+    "awayTeam": "Alex Michelsen",
+    "homeTeam": "Juan Manuel Cerundolo",
+    "awayOdds": "-338",
+    "homeOdds": "+268",
+    "favTeam": "Alex Michelsen",
+    "leadML": -338,
+    "gap": 15
+  },
+  {
+    "sport": "tennis",
+    "gameDate": "2026-12-03T09:25:17.639356+00:00",
+    "awayTeam": "Quentin Halys",
+    "homeTeam": "Lorenzo Sonego",
+    "awayOdds": "-132",
+    "homeOdds": "+112",
+    "favTeam": "Quentin Halys",
+    "leadML": -132,
+    "gap": 14
+  },
+  {
+    "sport": "tennis",
+    "gameDate": "2026-12-03T15:55:17.639356+00:00",
     "awayTeam": "Jessica Pegula",
     "homeTeam": "Marta Kostyuk",
     "awayOdds": "-170",
@@ -122,7 +122,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-03T05:48:12.664049+00:00",
+    "gameDate": "2026-12-03T17:25:17.639356+00:00",
     "awayTeam": "Cori Gauff",
     "homeTeam": "Linda Noskova",
     "awayOdds": "-164",
@@ -133,7 +133,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-03T07:13:12.664049+00:00",
+    "gameDate": "2026-12-03T18:50:17.639356+00:00",
     "awayTeam": "Siniakova & Townsend",
     "homeTeam": "Perez & Schuurs",
     "awayOdds": "-546",
@@ -144,7 +144,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-03T08:43:12.664049+00:00",
+    "gameDate": "2026-12-03T20:20:17.639356+00:00",
     "awayTeam": "Errani & Paolini",
     "homeTeam": "Kudermetova & Chan",
     "awayOdds": "-110",
@@ -155,7 +155,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-03T12:13:12.664049+00:00",
+    "gameDate": "2026-12-03T23:50:17.639356+00:00",
     "awayTeam": "Mertens & Zhang",
     "homeTeam": "Dabrowski & Stefani",
     "awayOdds": "+171",
@@ -165,14 +165,25 @@
     "gap": 14
   },
   {
+    "sport": "hockey",
+    "gameDate": "2026-12-04T00:10:00Z",
+    "awayTeam": "Columbus Blue Jackets",
+    "homeTeam": "Carolina Hurricanes",
+    "awayOdds": "+250",
+    "homeOdds": "-312",
+    "favTeam": "Carolina Hurricanes",
+    "leadML": -312,
+    "gap": 14
+  },
+  {
     "sport": "football",
     "gameDate": "2026-12-04T01:15:00Z",
     "awayTeam": "Kansas City Chiefs",
     "homeTeam": "Los Angeles Rams",
-    "awayOdds": "-130",
-    "homeOdds": "+110",
+    "awayOdds": "-127",
+    "homeOdds": "+106",
     "favTeam": "Kansas City Chiefs",
-    "leadML": -130,
+    "leadML": -127,
     "gap": 20
   },
   {
@@ -188,18 +199,51 @@
   },
   {
     "sport": "soccer",
-    "gameDate": "2026-12-06T00:00:00Z",
-    "awayTeam": "Boca Juniors",
-    "homeTeam": "Rosario Central",
-    "awayOdds": "+165",
-    "homeOdds": "+180",
-    "favTeam": "Boca Juniors",
-    "leadML": 165,
+    "gameDate": "2026-12-06T02:00:00Z",
+    "awayTeam": "Adelaide United",
+    "homeTeam": "Wellington Phoenix FC",
+    "awayOdds": "+287",
+    "homeOdds": "-122",
+    "favTeam": "Wellington Phoenix FC",
+    "leadML": -122,
+    "gap": 14
+  },
+  {
+    "sport": "football",
+    "gameDate": "2026-12-06T18:00:00Z",
+    "awayTeam": "Detroit Lions",
+    "homeTeam": "Atlanta Falcons",
+    "awayOdds": "-256",
+    "homeOdds": "+211",
+    "favTeam": "Detroit Lions",
+    "leadML": -256,
+    "gap": 14
+  },
+  {
+    "sport": "football",
+    "gameDate": "2026-12-06T18:00:00Z",
+    "awayTeam": "Jacksonville Jaguars",
+    "homeTeam": "Chicago Bears",
+    "awayOdds": "+142",
+    "homeOdds": "-167",
+    "favTeam": "Chicago Bears",
+    "leadML": -167,
+    "gap": 14
+  },
+  {
+    "sport": "football",
+    "gameDate": "2026-12-06T18:00:00Z",
+    "awayTeam": "Cincinnati Bengals",
+    "homeTeam": "Cleveland Browns",
+    "awayOdds": "-333",
+    "homeOdds": "+266",
+    "favTeam": "Cincinnati Bengals",
+    "leadML": -333,
     "gap": 14
   },
   {
     "sport": "soccer",
-    "gameDate": "2026-12-06T00:00:00Z",
+    "gameDate": "2026-12-06T22:00:00Z",
     "awayTeam": "Independiente",
     "homeTeam": "River Plate",
     "awayOdds": "+565",
@@ -209,47 +253,14 @@
     "gap": 14
   },
   {
-    "sport": "football",
-    "gameDate": "2026-12-06T18:00:00Z",
-    "awayTeam": "Detroit Lions",
-    "homeTeam": "Atlanta Falcons",
-    "awayOdds": "-263",
-    "homeOdds": "+213",
-    "favTeam": "Detroit Lions",
-    "leadML": -263,
-    "gap": 14
-  },
-  {
-    "sport": "football",
-    "gameDate": "2026-12-06T18:00:00Z",
-    "awayTeam": "Jacksonville Jaguars",
-    "homeTeam": "Chicago Bears",
-    "awayOdds": "+155",
-    "homeOdds": "-185",
-    "favTeam": "Chicago Bears",
-    "leadML": -185,
-    "gap": 14
-  },
-  {
-    "sport": "football",
-    "gameDate": "2026-12-06T18:00:00Z",
-    "awayTeam": "Cincinnati Bengals",
-    "homeTeam": "Cleveland Browns",
-    "awayOdds": "-303",
-    "homeOdds": "+250",
-    "favTeam": "Cincinnati Bengals",
-    "leadML": -303,
-    "gap": 14
-  },
-  {
     "sport": "soccer",
     "gameDate": "2026-12-07T01:00:00Z",
     "awayTeam": "Boca Juniors",
     "homeTeam": "Rosario Central",
-    "awayOdds": "+174",
-    "homeOdds": "+185",
+    "awayOdds": "+169",
+    "homeOdds": "+190",
     "favTeam": "Boca Juniors",
-    "leadML": 174,
+    "leadML": 169,
     "gap": 14
   }
 ]
