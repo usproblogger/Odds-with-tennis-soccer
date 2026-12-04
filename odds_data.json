@@ -1,46 +1,13 @@
 [
   {
-    "sport": "tennis",
-    "gameDate": "2026-12-04T19:08:10.610503+00:00",
-    "awayTeam": "Alexander Shevchenko",
-    "homeTeam": "Adrian Mannarino",
-    "awayOdds": "+102",
-    "homeOdds": "-122",
-    "favTeam": "Adrian Mannarino",
-    "leadML": -122,
-    "gap": 14
-  },
-  {
-    "sport": "tennis",
-    "gameDate": "2026-12-04T19:09:10.610503+00:00",
-    "awayTeam": "Alex Michelsen",
-    "homeTeam": "Juan Manuel Cerundolo",
-    "awayOdds": "-338",
-    "homeOdds": "+268",
-    "favTeam": "Alex Michelsen",
-    "leadML": -338,
-    "gap": 15
-  },
-  {
-    "sport": "tennis",
-    "gameDate": "2026-12-04T20:43:10.610503+00:00",
-    "awayTeam": "Quentin Halys",
-    "homeTeam": "Lorenzo Sonego",
-    "awayOdds": "-132",
-    "homeOdds": "+112",
-    "favTeam": "Quentin Halys",
-    "leadML": -132,
-    "gap": 14
-  },
-  {
     "sport": "basketball",
     "gameDate": "2026-12-05T00:10:00Z",
     "awayTeam": "Philadelphia 76ers",
     "homeTeam": "Atlanta Hawks",
-    "awayOdds": "-118",
-    "homeOdds": "-101",
+    "awayOdds": "-114",
+    "homeOdds": "-104",
     "favTeam": "Philadelphia 76ers",
-    "leadML": -118,
+    "leadML": -114,
     "gap": 14
   },
   {
@@ -48,10 +15,10 @@
     "gameDate": "2026-12-05T00:10:00Z",
     "awayTeam": "San Jose Sharks",
     "homeTeam": "New York Islanders",
-    "awayOdds": "+150",
-    "homeOdds": "-179",
+    "awayOdds": "+130",
+    "homeOdds": "-154",
     "favTeam": "New York Islanders",
-    "leadML": -179,
+    "leadML": -154,
     "gap": 14
   },
   {
@@ -59,10 +26,10 @@
     "gameDate": "2026-12-05T01:10:00Z",
     "awayTeam": "Chicago Blackhawks",
     "homeTeam": "St Louis Blues",
-    "awayOdds": "+225",
-    "homeOdds": "-278",
+    "awayOdds": "+235",
+    "homeOdds": "-294",
     "favTeam": "St Louis Blues",
-    "leadML": -278,
+    "leadML": -294,
     "gap": 14
   },
   {
@@ -81,10 +48,10 @@
     "gameDate": "2026-12-05T02:40:00Z",
     "awayTeam": "San Antonio Spurs",
     "homeTeam": "Dallas Mavericks",
-    "awayOdds": "-345",
-    "homeOdds": "+276",
+    "awayOdds": "-323",
+    "homeOdds": "+263",
     "favTeam": "San Antonio Spurs",
-    "leadML": -345,
+    "leadML": -323,
     "gap": 14
   },
   {
@@ -92,15 +59,59 @@
     "gameDate": "2026-12-05T03:10:00Z",
     "awayTeam": "Seattle Kraken",
     "homeTeam": "Anaheim Ducks",
-    "awayOdds": "+154",
-    "homeOdds": "-185",
+    "awayOdds": "+164",
+    "homeOdds": "-196",
     "favTeam": "Anaheim Ducks",
-    "leadML": -185,
+    "leadML": -196,
     "gap": 14
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-05T03:13:10.610503+00:00",
+    "gameDate": "2026-12-05T06:57:56.399644+00:00",
+    "awayTeam": "Alexander Shevchenko",
+    "homeTeam": "Adrian Mannarino",
+    "awayOdds": "+102",
+    "homeOdds": "-122",
+    "favTeam": "Adrian Mannarino",
+    "leadML": -122,
+    "gap": 14
+  },
+  {
+    "sport": "tennis",
+    "gameDate": "2026-12-05T06:58:56.399644+00:00",
+    "awayTeam": "Alex Michelsen",
+    "homeTeam": "Juan Manuel Cerundolo",
+    "awayOdds": "-338",
+    "homeOdds": "+268",
+    "favTeam": "Alex Michelsen",
+    "leadML": -338,
+    "gap": 15
+  },
+  {
+    "sport": "tennis",
+    "gameDate": "2026-12-05T08:32:56.399644+00:00",
+    "awayTeam": "Quentin Halys",
+    "homeTeam": "Lorenzo Sonego",
+    "awayOdds": "-132",
+    "homeOdds": "+112",
+    "favTeam": "Quentin Halys",
+    "leadML": -132,
+    "gap": 14
+  },
+  {
+    "sport": "soccer",
+    "gameDate": "2026-12-05T08:40:00Z",
+    "awayTeam": "Perth Glory",
+    "homeTeam": "Western Sydney Wanderers",
+    "awayOdds": "+449",
+    "homeOdds": "-189",
+    "favTeam": "Western Sydney Wanderers",
+    "leadML": -189,
+    "gap": 14
+  },
+  {
+    "sport": "tennis",
+    "gameDate": "2026-12-05T15:02:56.399644+00:00",
     "awayTeam": "Jessica Pegula",
     "homeTeam": "Marta Kostyuk",
     "awayOdds": "-170",
@@ -111,7 +122,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-05T04:43:10.610503+00:00",
+    "gameDate": "2026-12-05T16:32:56.399644+00:00",
     "awayTeam": "Cori Gauff",
     "homeTeam": "Linda Noskova",
     "awayOdds": "-164",
@@ -122,7 +133,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-05T06:08:10.610503+00:00",
+    "gameDate": "2026-12-05T17:57:56.399644+00:00",
     "awayTeam": "Siniakova & Townsend",
     "homeTeam": "Perez & Schuurs",
     "awayOdds": "-546",
@@ -133,7 +144,7 @@
   },
   {
     "sport": "tennis",
-    "gameDate": "2026-12-05T07:38:10.610503+00:00",
+    "gameDate": "2026-12-05T19:27:56.399644+00:00",
     "awayTeam": "Errani & Paolini",
     "homeTeam": "Kudermetova & Chan",
     "awayOdds": "-110",
@@ -143,19 +154,8 @@
     "gap": 14
   },
   {
-    "sport": "soccer",
-    "gameDate": "2026-12-05T08:40:00Z",
-    "awayTeam": "Perth Glory",
-    "homeTeam": "Western Sydney Wanderers",
-    "awayOdds": "+426",
-    "homeOdds": "-185",
-    "favTeam": "Western Sydney Wanderers",
-    "leadML": -185,
-    "gap": 14
-  },
-  {
     "sport": "tennis",
-    "gameDate": "2026-12-05T11:08:10.610503+00:00",
+    "gameDate": "2026-12-05T22:57:56.399644+00:00",
     "awayTeam": "Mertens & Zhang",
     "homeTeam": "Dabrowski & Stefani",
     "awayOdds": "+171",
@@ -202,10 +202,10 @@
     "gameDate": "2026-12-06T18:00:00Z",
     "awayTeam": "Detroit Lions",
     "homeTeam": "Atlanta Falcons",
-    "awayOdds": "-250",
-    "homeOdds": "+205",
+    "awayOdds": "-312",
+    "homeOdds": "+254",
     "favTeam": "Detroit Lions",
-    "leadML": -250,
+    "leadML": -312,
     "gap": 14
   },
   {
@@ -213,10 +213,10 @@
     "gameDate": "2026-12-06T18:00:00Z",
     "awayTeam": "Jacksonville Jaguars",
     "homeTeam": "Chicago Bears",
-    "awayOdds": "+135",
-    "homeOdds": "-161",
+    "awayOdds": "+140",
+    "homeOdds": "-167",
     "favTeam": "Chicago Bears",
-    "leadML": -161,
+    "leadML": -167,
     "gap": 14
   },
   {
@@ -225,7 +225,7 @@
     "awayTeam": "Cincinnati Bengals",
     "homeTeam": "Cleveland Browns",
     "awayOdds": "-357",
-    "homeOdds": "+283",
+    "homeOdds": "+289",
     "favTeam": "Cincinnati Bengals",
     "leadML": -357,
     "gap": 14
